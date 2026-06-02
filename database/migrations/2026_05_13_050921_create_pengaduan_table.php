@@ -11,14 +11,14 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('pengaduan', function (Blueprint $table) {
+        Schema::create('pengaduan', function(Blueprint $table) {
             $table->id();
             $table->unsignedBigInteger('masyarakat_id');
             $table->unsignedBigInteger('kategori_id');
             $table->date('tanggalpengaduan');
             $table->text('isipengaduan');
             $table->text('foto');
-            $table->enum('status',['new', 'process', 'selesai', 'di tolak']);
+            $table->enum('status',['new', 'process', 'Selesai', 'di tolak']);
             $table->timestamps();
         });
     }
